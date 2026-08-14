@@ -1,3 +1,5 @@
+
+
 # Face Detection Function in Python for TouchDesigner
 
 [![Software License](https://img.shields.io/badge/license-MIT-brightgreen.svg)](LICENSE)
@@ -6,7 +8,7 @@
 
 Face Detection Function in Python for Touchdesigner.
 Touchdesigner itself doesn't have the function of developing face detection for camera.
-When you don't have Kinect or RealSense at hand, you can consider using your PC/labtop's own camera as the input method of TouchDesigner.
+When you don't have Kinect or RealSense at hand, you can consider using your PC/laptop's own camera as the input method of TouchDesigner.
 Python combines the OpenCV library to implement simple face recognition and pass data to TD via OSC.
 
 一个通过Python实现TD的面部识别功能的小工具。
